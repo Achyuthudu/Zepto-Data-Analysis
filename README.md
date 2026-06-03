@@ -118,8 +118,3 @@ CREATE TABLE zepto (
 
       - Create a database and run the SQL file
 
-
-## 👨‍💻 Author
-
-Built by **Kasimkuppam Achyuthudu**  
-Feel free to use, modify, or extend this program.
